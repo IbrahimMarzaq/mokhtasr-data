@@ -1,8 +1,23 @@
 {
  "v": 1,
- "built": "2026-11-28 23:44:43",
- "date": "28 نوفمبر 2026",
+ "built": "2026-11-29 09:51:04",
+ "date": "29 نوفمبر 2026",
  "pub": [
+  {
+   "code": "arabic",
+   "ar": "العربية",
+   "native": "العربية",
+   "handle": "@mokhtasr_ar",
+   "dir": "rtl",
+   "iso": "ar",
+   "kind": "dar",
+   "n": 48,
+   "playlist": "PLE5ZpTGuw7Yg",
+   "fatiha": "in9DBmRnKUY",
+   "intro": "Il1tgFYrj1w",
+   "thumb": "in9DBmRnKUY",
+   "ready": true
+  },
   {
    "code": "urdu",
    "ar": "الأردية",
@@ -61,21 +76,6 @@
    "fatiha": "Nw1wSR1YJ-g",
    "intro": "KbDMM-6WjBA",
    "thumb": "Nw1wSR1YJ-g",
-   "ready": true
-  },
-  {
-   "code": "arabic",
-   "ar": "العربية",
-   "native": "العربية",
-   "handle": "@mokhtasr_ar",
-   "dir": "rtl",
-   "iso": "ar",
-   "kind": "dar",
-   "n": 39,
-   "playlist": "PLE5ZpTGuw7Yg",
-   "fatiha": "in9DBmRnKUY",
-   "intro": "Il1tgFYrj1w",
-   "thumb": "in9DBmRnKUY",
    "ready": true
   },
   {
@@ -923,6 +923,42 @@
    [
     1,
     "in9DBmRnKUY"
+   ],
+   [
+    58,
+    "dg980tPRFtA"
+   ],
+   [
+    59,
+    "lCN9f900V-Q"
+   ],
+   [
+    60,
+    "iEa2gWouQ9A"
+   ],
+   [
+    61,
+    "guCt5eoSRvg"
+   ],
+   [
+    62,
+    "_mGDDGwZYO4"
+   ],
+   [
+    63,
+    "CjGo68PtT6w"
+   ],
+   [
+    64,
+    "Dbcd-oXHhEY"
+   ],
+   [
+    65,
+    "WZu5S9y4NnU"
+   ],
+   [
+    66,
+    "M2gzg-cDTyM"
    ],
    [
     78,
