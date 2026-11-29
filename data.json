@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-11-29 12:20:51",
+ "built": "2026-11-29 14:22:56",
  "date": "29 نوفمبر 2026",
  "pub": [
   {
@@ -16,6 +16,36 @@
    "fatiha": "in9DBmRnKUY",
    "intro": "Il1tgFYrj1w",
    "thumb": "in9DBmRnKUY",
+   "ready": true
+  },
+  {
+   "code": "french",
+   "ar": "الفرنسية",
+   "native": "Français",
+   "handle": "@mokhtasr_fr",
+   "dir": "ltr",
+   "iso": "fr",
+   "kind": "dar",
+   "n": 49,
+   "playlist": "PLfnmZC1pJuVU",
+   "fatiha": "gF_qZQkFPH4",
+   "intro": "jc0-ng9gNZQ",
+   "thumb": "gF_qZQkFPH4",
+   "ready": true
+  },
+  {
+   "code": "kyrgyz",
+   "ar": "القرغيزية",
+   "native": "Кыргызча",
+   "handle": "@mokhtasr_ky",
+   "dir": "ltr",
+   "iso": "ky",
+   "kind": "dar",
+   "n": 49,
+   "playlist": "PLdQiNGPEvRkE",
+   "fatiha": "BOz3G-1tUKc",
+   "intro": "8sUfIO-16Xs",
+   "thumb": "BOz3G-1tUKc",
    "ready": true
   },
   {
@@ -76,36 +106,6 @@
    "fatiha": "Nw1wSR1YJ-g",
    "intro": "KbDMM-6WjBA",
    "thumb": "Nw1wSR1YJ-g",
-   "ready": true
-  },
-  {
-   "code": "french",
-   "ar": "الفرنسية",
-   "native": "Français",
-   "handle": "@mokhtasr_fr",
-   "dir": "ltr",
-   "iso": "fr",
-   "kind": "dar",
-   "n": 39,
-   "playlist": "PLfnmZC1pJuVU",
-   "fatiha": "gF_qZQkFPH4",
-   "intro": "jc0-ng9gNZQ",
-   "thumb": "gF_qZQkFPH4",
-   "ready": true
-  },
-  {
-   "code": "kyrgyz",
-   "ar": "القرغيزية",
-   "native": "Кыргызча",
-   "handle": "@mokhtasr_ky",
-   "dir": "ltr",
-   "iso": "ky",
-   "kind": "dar",
-   "n": 39,
-   "playlist": "PLdQiNGPEvRkE",
-   "fatiha": "BOz3G-1tUKc",
-   "intro": "8sUfIO-16Xs",
-   "thumb": "BOz3G-1tUKc",
    "ready": true
   },
   {
@@ -1367,6 +1367,46 @@
     "BOz3G-1tUKc"
    ],
    [
+    67,
+    "iwn8hEEquyA"
+   ],
+   [
+    68,
+    "MfLBpdmyS-c"
+   ],
+   [
+    69,
+    "iNVbYRJ_0mg"
+   ],
+   [
+    70,
+    "Qtxjlsf-jvM"
+   ],
+   [
+    71,
+    "pX7bwaf5LLs"
+   ],
+   [
+    72,
+    "Bbu8YmxPlEM"
+   ],
+   [
+    73,
+    "w5JC7G8HJ8g"
+   ],
+   [
+    74,
+    "bB75jKoeV9Q"
+   ],
+   [
+    75,
+    "qCx0HzzJUnc"
+   ],
+   [
+    76,
+    "8k6lzuA7qLA"
+   ],
+   [
     78,
     "cvbLxTKKLnY"
    ],
@@ -1835,6 +1875,46 @@
    [
     1,
     "gF_qZQkFPH4"
+   ],
+   [
+    67,
+    "RwOsaDfA9DQ"
+   ],
+   [
+    68,
+    "BUYrRxqcNNc"
+   ],
+   [
+    69,
+    "w2lifDVlVPI"
+   ],
+   [
+    70,
+    "uhq4rbnEXuM"
+   ],
+   [
+    71,
+    "nftaPqV8vKE"
+   ],
+   [
+    72,
+    "wLs5hIYfWnY"
+   ],
+   [
+    73,
+    "xA6imVizvjI"
+   ],
+   [
+    74,
+    "pPNZe__3Awg"
+   ],
+   [
+    75,
+    "HcmsO73UU-I"
+   ],
+   [
+    76,
+    "4i7SDn1UR_c"
    ],
    [
     78,
