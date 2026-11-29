@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-11-29 14:22:56",
+ "built": "2026-11-29 16:25:27",
  "date": "29 نوفمبر 2026",
  "pub": [
   {
@@ -11,7 +11,7 @@
    "dir": "rtl",
    "iso": "ar",
    "kind": "dar",
-   "n": 52,
+   "n": 61,
    "playlist": "PLE5ZpTGuw7Yg",
    "fatiha": "in9DBmRnKUY",
    "intro": "Il1tgFYrj1w",
@@ -56,7 +56,7 @@
    "dir": "rtl",
    "iso": "ur",
    "kind": "dar",
-   "n": 39,
+   "n": 46,
    "playlist": "PLL1zhhkKQzs0",
    "fatiha": "duiilMWiURs",
    "intro": "QJ9DGQvnvc4",
@@ -652,7 +652,7 @@
  "soon": [],
  "extra": {
   "portal": 1,
-  "arabic_asmari": 51
+  "arabic_asmari": 60
  },
  "shorts": {
   "akan": {
@@ -937,6 +937,42 @@
     "5fyUVd-83lM"
    ],
    [
+    49,
+    "lTG7XJi9Mx0"
+   ],
+   [
+    50,
+    "Ffa3ZmJmz7A"
+   ],
+   [
+    51,
+    "rOj5pqlVrbE"
+   ],
+   [
+    52,
+    "ZhooX6XydDk"
+   ],
+   [
+    53,
+    "dAyTxrA3W8I"
+   ],
+   [
+    54,
+    "ZQkoa9iTx9U"
+   ],
+   [
+    55,
+    "CPM0dsMii0Q"
+   ],
+   [
+    56,
+    "hQ4tqG9MULI"
+   ],
+   [
+    57,
+    "2b0pWpwR4og"
+   ],
+   [
     58,
     "dg980tPRFtA"
    ],
@@ -1207,6 +1243,34 @@
    [
     1,
     "duiilMWiURs"
+   ],
+   [
+    54,
+    "r3qRdSR0e_k"
+   ],
+   [
+    55,
+    "XIujy85oZP8"
+   ],
+   [
+    57,
+    "SN1GvOb7xdM"
+   ],
+   [
+    58,
+    "J3q80-D43f4"
+   ],
+   [
+    59,
+    "GPw1Bve3wE0"
+   ],
+   [
+    60,
+    "NlC8y07tBrY"
+   ],
+   [
+    61,
+    "wWPc70lqEnY"
    ],
    [
     78,
@@ -5355,6 +5419,38 @@
     "0vMwBpeqwVM"
    ],
    [
+    49,
+    "WYIyVYCvqJc"
+   ],
+   [
+    50,
+    "i4qcxyhpEx4"
+   ],
+   [
+    51,
+    "rVi-C4JGSH8"
+   ],
+   [
+    52,
+    "rk-eiZO_7Jo"
+   ],
+   [
+    53,
+    "-Wiewg0yTuI"
+   ],
+   [
+    54,
+    "09BN1TdSNHA"
+   ],
+   [
+    55,
+    "vbFPEWgCP0k"
+   ],
+   [
+    56,
+    "O1dIxAok8AQ"
+   ],
+   [
     58,
     "pBk2ZzXtK7A"
    ],
@@ -5393,6 +5489,10 @@
    [
     67,
     "JVvZzcMudfI"
+   ],
+   [
+    68,
+    "mCvfBXa3VDQ"
    ],
    [
     78,
