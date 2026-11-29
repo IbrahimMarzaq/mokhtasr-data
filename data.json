@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-11-29 11:39:32",
+ "built": "2026-11-29 11:43:08",
  "date": "29 نوفمبر 2026",
  "pub": [
   {
@@ -311,7 +311,7 @@
    "dir": "ltr",
    "iso": "ak",
    "kind": "silent",
-   "n": 23,
+   "n": 24,
    "playlist": "PLGuzPWKD8vMs",
    "fatiha": "w6OMqXL0G5I",
    "intro": null,
@@ -326,7 +326,7 @@
    "dir": "ltr",
    "iso": "km",
    "kind": "tts",
-   "n": 23,
+   "n": 24,
    "playlist": "PLZBqSPQuulaE",
    "fatiha": "9QrEPXnZrrc",
    "intro": "7wLoE20aqAs",
@@ -341,7 +341,7 @@
    "dir": "ltr",
    "iso": "ml",
    "kind": "tts",
-   "n": 23,
+   "n": 24,
    "playlist": "PLHYPsBbrklfY",
    "fatiha": "A_zyYAJRFfM",
    "intro": "tCn558fVYx8",
@@ -3579,6 +3579,10 @@
     "b1jLO-AbvCk"
    ],
    [
+    98,
+    "hmR2gGflxOc"
+   ],
+   [
     112,
     "B4Vm6jKXuyw"
    ]
@@ -4665,6 +4669,10 @@
     "bRjaPQqV4Lc"
    ],
    [
+    98,
+    "g0pHOIgNqwY"
+   ],
+   [
     112,
     "S9SJK048iPI"
    ]
@@ -5021,6 +5029,10 @@
    [
     98,
     "3c5ZuV24sy0"
+   ],
+   [
+    99,
+    "_yc52uSQSCQ"
    ],
    [
     112,
