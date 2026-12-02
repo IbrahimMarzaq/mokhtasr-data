@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-12-02 11:38:25",
+ "built": "2026-12-02 11:43:13",
  "date": "2 ديسمبر 2026",
  "pub": [
   {
@@ -169,6 +169,36 @@
    "ready": true
   },
   {
+   "code": "bengali",
+   "ar": "البنغالية",
+   "native": "বাংলা",
+   "handle": "@mokhtasr_bn",
+   "dir": "ltr",
+   "iso": "bn",
+   "kind": "tts",
+   "n": 38,
+   "playlist": "PLJzym6E7S7uI",
+   "fatiha": "E5fVZUMV0iA",
+   "intro": "3w9IyQO_Hxo",
+   "thumb": "E5fVZUMV0iA",
+   "ready": true
+  },
+  {
+   "code": "persian",
+   "ar": "الفارسية",
+   "native": "فارسی",
+   "handle": "@mokhtasr_fa",
+   "dir": "rtl",
+   "iso": "fa",
+   "kind": "tts",
+   "n": 38,
+   "playlist": "PLJ5HfAzlqzZU",
+   "fatiha": "f-rRdpvLFXQ",
+   "intro": "1D9mbpnob0s",
+   "thumb": "f-rRdpvLFXQ",
+   "ready": true
+  },
+  {
    "code": "kurdish",
    "ar": "الكردية",
    "native": "کوردی",
@@ -196,36 +226,6 @@
    "fatiha": "38TwGFPQYvc",
    "intro": "wyjjV7rxDlM",
    "thumb": "38TwGFPQYvc",
-   "ready": true
-  },
-  {
-   "code": "bengali",
-   "ar": "البنغالية",
-   "native": "বাংলা",
-   "handle": "@mokhtasr_bn",
-   "dir": "ltr",
-   "iso": "bn",
-   "kind": "tts",
-   "n": 37,
-   "playlist": "PLJzym6E7S7uI",
-   "fatiha": "E5fVZUMV0iA",
-   "intro": "3w9IyQO_Hxo",
-   "thumb": "E5fVZUMV0iA",
-   "ready": true
-  },
-  {
-   "code": "persian",
-   "ar": "الفارسية",
-   "native": "فارسی",
-   "handle": "@mokhtasr_fa",
-   "dir": "rtl",
-   "iso": "fa",
-   "kind": "tts",
-   "n": 37,
-   "playlist": "PLJ5HfAzlqzZU",
-   "fatiha": "f-rRdpvLFXQ",
-   "intro": "1D9mbpnob0s",
-   "thumb": "f-rRdpvLFXQ",
    "ready": true
   },
   {
@@ -319,6 +319,21 @@
    "ready": true
   },
   {
+   "code": "nepali",
+   "ar": "النيبالية",
+   "native": "नेपाली",
+   "handle": "@mokhtasr_ne",
+   "dir": "ltr",
+   "iso": "ne",
+   "kind": "tts",
+   "n": 29,
+   "playlist": "PLUNVy9abxz0k",
+   "fatiha": "6d2NsnOfeFs",
+   "intro": "jmdcl7NPwkk",
+   "thumb": "6d2NsnOfeFs",
+   "ready": true
+  },
+  {
    "code": "akan",
    "ar": "الأكانية",
    "native": "Akan",
@@ -349,21 +364,6 @@
    "ready": true
   },
   {
-   "code": "nepali",
-   "ar": "النيبالية",
-   "native": "नेपाली",
-   "handle": "@mokhtasr_ne",
-   "dir": "ltr",
-   "iso": "ne",
-   "kind": "tts",
-   "n": 28,
-   "playlist": "PLUNVy9abxz0k",
-   "fatiha": "6d2NsnOfeFs",
-   "intro": "jmdcl7NPwkk",
-   "thumb": "6d2NsnOfeFs",
-   "ready": true
-  },
-  {
    "code": "portuguese",
    "ar": "البرتغالية",
    "native": "Português",
@@ -371,7 +371,7 @@
    "dir": "ltr",
    "iso": "pt",
    "kind": "tts",
-   "n": 26,
+   "n": 27,
    "playlist": "PLPpunjjO1PkE",
    "fatiha": "NY2H_au6Y48",
    "intro": "J4o0CV1W_2w",
@@ -386,7 +386,7 @@
    "dir": "ltr",
    "iso": "sr",
    "kind": "tts",
-   "n": 26,
+   "n": 27,
    "playlist": "PLExhOrvpGjyg",
    "fatiha": "pZv0-D45m-Y",
    "intro": "dw0iMfIQ8tM",
@@ -544,6 +544,21 @@
    "ready": true
   },
   {
+   "code": "pashto",
+   "ar": "البشتو",
+   "native": "پښتو",
+   "handle": "@mokhtasr_ps",
+   "dir": "rtl",
+   "iso": "ps",
+   "kind": "tts",
+   "n": 18,
+   "playlist": "PLYyocjRW0Jhw",
+   "fatiha": "CcIPqLASzC8",
+   "intro": "x-dZ_32BMCE",
+   "thumb": "CcIPqLASzC8",
+   "ready": true
+  },
+  {
    "code": "swahili",
    "ar": "السواحيلية",
    "native": "Kiswahili",
@@ -556,21 +571,6 @@
    "fatiha": "jo1nMlGuWpk",
    "intro": "JybvZ-R9WGM",
    "thumb": "jo1nMlGuWpk",
-   "ready": true
-  },
-  {
-   "code": "pashto",
-   "ar": "البشتو",
-   "native": "پښتو",
-   "handle": "@mokhtasr_ps",
-   "dir": "rtl",
-   "iso": "ps",
-   "kind": "tts",
-   "n": 17,
-   "playlist": "PLYyocjRW0Jhw",
-   "fatiha": "CcIPqLASzC8",
-   "intro": "x-dZ_32BMCE",
-   "thumb": "CcIPqLASzC8",
    "ready": true
   },
   {
@@ -2845,6 +2845,10 @@
     "l_BafrkIoAE"
    ],
    [
+    107,
+    "xZFzGnIYMHs"
+   ],
+   [
     109,
     "NYkjOk7sE08"
    ],
@@ -3261,6 +3265,10 @@
    [
     113,
     "c4Nh0tOGMCc"
+   ],
+   [
+    114,
+    "982V69y1rA8"
    ]
   ],
   "amharic": [
@@ -4469,6 +4477,10 @@
     "6pN1NB0SeAw"
    ],
    [
+    103,
+    "lcT9c47GNug"
+   ],
+   [
     112,
     "FsbuE4FhIvU"
    ]
@@ -4533,6 +4545,10 @@
    [
     90,
     "inLN_u9gHXE"
+   ],
+   [
+    91,
+    "hFL5fdcRtAQ"
    ],
    [
     92,
@@ -4645,6 +4661,10 @@
     "elzC9pVjkSU"
    ],
    [
+    101,
+    "olPmvh8qsl4"
+   ],
+   [
     112,
     "oReImbZkSFc"
    ]
@@ -4749,6 +4769,10 @@
    [
     100,
     "bRf8IsRz7Lo"
+   ],
+   [
+    101,
+    "s-v8_mMYarc"
    ],
    [
     112,
