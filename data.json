@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-12-02 17:48:46",
+ "built": "2026-12-02 23:52:58",
  "date": "2 ديسمبر 2026",
  "pub": [
   {
@@ -6821,59 +6821,23 @@
   ]
  },
  "stats": {
-  "at": "2026-12-02 17:48",
+  "at": "2026-12-02 23:52",
   "channels": {
-   "dutch": {
-    "handle": "@mokhtasr_nl",
-    "subs": 2,
-    "views": 68,
-    "videos": 34,
+   "persian": {
+    "handle": "@mokhtasr_fa",
+    "subs": 13,
+    "views": 529,
+    "videos": 41,
     "long": {
-     "n": 32,
-     "views": 38,
-     "likes": 0,
-     "comments": 0
+     "n": 38,
+     "views": 121,
+     "likes": 3,
+     "comments": 1
     },
     "shorts": {
-     "n": 2,
-     "views": 35,
-     "likes": 0,
-     "comments": 0
-    }
-   },
-   "uzbek": {
-    "handle": "@mokhtasr_uz",
-    "subs": 1,
-    "views": 32,
-    "videos": 10,
-    "long": {
-     "n": 9,
-     "views": 25,
-     "likes": 0,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 1,
-     "views": 15,
-     "likes": 0,
-     "comments": 0
-    }
-   },
-   "italian": {
-    "handle": "@mokhtasr_it",
-    "subs": 0,
-    "views": 18,
-    "videos": 8,
-    "long": {
-     "n": 8,
-     "views": 18,
-     "likes": 0,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 0,
-     "views": 0,
-     "likes": 0,
+     "n": 3,
+     "views": 694,
+     "likes": 25,
      "comments": 0
     }
    },
@@ -6884,87 +6848,51 @@
     "videos": 34,
     "long": {
      "n": 32,
-     "views": 32,
+     "views": 33,
      "likes": 0,
      "comments": 0
     },
     "shorts": {
      "n": 2,
-     "views": 41,
+     "views": 42,
      "likes": 1,
      "comments": 0
     }
    },
-   "indonesian": {
-    "handle": "@mokhtasr_id",
+   "luganda": {
+    "handle": "@mokhtasr_lg",
     "subs": 0,
-    "views": 291,
+    "views": 8,
     "videos": 21,
     "long": {
-     "n": 20,
-     "views": 50,
-     "likes": 1,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 1,
-     "views": 257,
-     "likes": 14,
-     "comments": 0
-    }
-   },
-   "turkish": {
-    "handle": "@mokhtasr_tr",
-    "subs": 3,
-    "views": 285,
-    "videos": 24,
-    "long": {
-     "n": 22,
-     "views": 25,
+     "n": 19,
+     "views": 16,
      "likes": 0,
      "comments": 0
     },
     "shorts": {
      "n": 2,
-     "views": 270,
-     "likes": 11,
-     "comments": 2
-    }
-   },
-   "uyghur": {
-    "handle": "@mokhtasr_ug",
-    "subs": 0,
-    "views": 19,
-    "videos": 22,
-    "long": {
-     "n": 21,
      "views": 28,
      "likes": 0,
      "comments": 0
+    }
+   },
+   "albanian": {
+    "handle": "@mokhtasr_sq",
+    "subs": 1,
+    "views": 42,
+    "videos": 12,
+    "long": {
+     "n": 11,
+     "views": 48,
+     "likes": 1,
+     "comments": 0
     },
     "shorts": {
      "n": 1,
-     "views": 0,
+     "views": 10,
      "likes": 0,
      "comments": 0
-    }
-   },
-   "russian": {
-    "handle": "@mokhtasr_ru",
-    "subs": 43,
-    "views": 4581,
-    "videos": 43,
-    "long": {
-     "n": 39,
-     "views": 61,
-     "likes": 0,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 4,
-     "views": 5195,
-     "likes": 343,
-     "comments": 10
     }
    },
    "japanese": {
@@ -6980,43 +6908,151 @@
     },
     "shorts": {
      "n": 4,
-     "views": 49,
+     "views": 56,
      "likes": 0,
      "comments": 0
     }
    },
-   "persian": {
-    "handle": "@mokhtasr_fa",
-    "subs": 9,
-    "views": 529,
-    "videos": 41,
+   "kyrgyz": {
+    "handle": "@mokhtasr_ky",
+    "subs": 6,
+    "views": 70,
+    "videos": 71,
     "long": {
-     "n": 38,
-     "views": 115,
+     "n": 69,
+     "views": 82,
      "likes": 3,
-     "comments": 1
+     "comments": 0
     },
     "shorts": {
-     "n": 3,
-     "views": 552,
-     "likes": 20,
+     "n": 2,
+     "views": 5,
+     "likes": 0,
      "comments": 0
     }
    },
-   "fulani": {
-    "handle": "@mokhtasr_ff",
-    "subs": 0,
-    "views": 13,
-    "videos": 28,
+   "azerbaijani": {
+    "handle": "@mokhtasr_az",
+    "subs": 5,
+    "views": 365,
+    "videos": 40,
     "long": {
-     "n": 26,
-     "views": 6,
+     "n": 37,
+     "views": 52,
+     "likes": 0,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 3,
+     "views": 428,
+     "likes": 26,
+     "comments": 2
+    }
+   },
+   "turkish": {
+    "handle": "@mokhtasr_tr",
+    "subs": 5,
+    "views": 286,
+    "videos": 24,
+    "long": {
+     "n": 22,
+     "views": 26,
      "likes": 0,
      "comments": 0
     },
     "shorts": {
      "n": 2,
-     "views": 7,
+     "views": 358,
+     "likes": 14,
+     "comments": 2
+    }
+   },
+   "spanish": {
+    "handle": "@mokhtasr_es",
+    "subs": 1,
+    "views": 46,
+    "videos": 16,
+    "long": {
+     "n": 15,
+     "views": 26,
+     "likes": 0,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 1,
+     "views": 20,
+     "likes": 0,
+     "comments": 0
+    }
+   },
+   "uyghur": {
+    "handle": "@mokhtasr_ug",
+    "subs": 0,
+    "views": 19,
+    "videos": 22,
+    "long": {
+     "n": 21,
+     "views": 29,
+     "likes": 0,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 1,
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    }
+   },
+   "english": {
+    "handle": "@mokhtasr_en",
+    "subs": 5,
+    "views": 628,
+    "videos": 71,
+    "long": {
+     "n": 71,
+     "views": 162,
+     "likes": 4,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 2,
+     "views": 487,
+     "likes": 21,
+     "comments": 0
+    }
+   },
+   "sinhala": {
+    "handle": "@mokhtasr_si",
+    "subs": 1,
+    "views": 20,
+    "videos": 18,
+    "long": {
+     "n": 17,
+     "views": 22,
+     "likes": 0,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 1,
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    }
+   },
+   "hausa": {
+    "handle": "@mokhtasr_ha",
+    "subs": 5,
+    "views": 310,
+    "videos": 55,
+    "long": {
+     "n": 51,
+     "views": 243,
+     "likes": 5,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 4,
+     "views": 26,
      "likes": 0,
      "comments": 0
     }
@@ -7039,21 +7075,21 @@
      "comments": 0
     }
    },
-   "nepali": {
-    "handle": "@mokhtasr_ne",
-    "subs": 1,
-    "views": 9,
-    "videos": 31,
+   "bengali": {
+    "handle": "@mokhtasr_bn",
+    "subs": 2,
+    "views": 49,
+    "videos": 40,
     "long": {
-     "n": 29,
-     "views": 13,
+     "n": 38,
+     "views": 23,
      "likes": 0,
      "comments": 0
     },
     "shorts": {
      "n": 2,
-     "views": 5,
-     "likes": 0,
+     "views": 28,
+     "likes": 2,
      "comments": 0
     }
    },
@@ -7064,33 +7100,105 @@
     "videos": 31,
     "long": {
      "n": 28,
-     "views": 42,
+     "views": 46,
      "likes": 2,
      "comments": 1
     },
     "shorts": {
      "n": 3,
-     "views": 155,
+     "views": 177,
      "likes": 6,
      "comments": 0
     }
    },
-   "azerbaijani": {
-    "handle": "@mokhtasr_az",
-    "subs": 5,
-    "views": 365,
-    "videos": 40,
+   "chinese": {
+    "handle": "@mokhtasr_zh",
+    "subs": 1,
+    "views": 30,
+    "videos": 43,
     "long": {
-     "n": 37,
-     "views": 51,
+     "n": 39,
+     "views": 22,
+     "likes": 0,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 4,
+     "views": 14,
+     "likes": 2,
+     "comments": 0
+    }
+   },
+   "serbian": {
+    "handle": "@mokhtasr_sr",
+    "subs": 1,
+    "views": 60,
+    "videos": 30,
+    "long": {
+     "n": 27,
+     "views": 6,
      "likes": 0,
      "comments": 0
     },
     "shorts": {
      "n": 3,
-     "views": 385,
-     "likes": 24,
-     "comments": 2
+     "views": 56,
+     "likes": 1,
+     "comments": 0
+    }
+   },
+   "khmer": {
+    "handle": "@mokhtasr_km",
+    "subs": 2,
+    "views": 63,
+    "videos": 32,
+    "long": {
+     "n": 31,
+     "views": 60,
+     "likes": 0,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 1,
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    }
+   },
+   "fulani": {
+    "handle": "@mokhtasr_ff",
+    "subs": 0,
+    "views": 13,
+    "videos": 28,
+    "long": {
+     "n": 26,
+     "views": 10,
+     "likes": 0,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 2,
+     "views": 7,
+     "likes": 0,
+     "comments": 0
+    }
+   },
+   "malagasy": {
+    "handle": "@mokhtasr_mg",
+    "subs": 1,
+    "views": 104,
+    "videos": 21,
+    "long": {
+     "n": 19,
+     "views": 70,
+     "likes": 1,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 2,
+     "views": 122,
+     "likes": 8,
+     "comments": 0
     }
    },
    "swahili": {
@@ -7100,7 +7208,7 @@
     "videos": 29,
     "long": {
      "n": 28,
-     "views": 123,
+     "views": 128,
      "likes": 3,
      "comments": 1
     },
@@ -7111,39 +7219,111 @@
      "comments": 0
     }
    },
-   "luganda": {
-    "handle": "@mokhtasr_lg",
-    "subs": 0,
-    "views": 8,
-    "videos": 21,
+   "pashto": {
+    "handle": "@mokhtasr_ps",
+    "subs": 4,
+    "views": 203,
+    "videos": 19,
     "long": {
-     "n": 19,
-     "views": 13,
+     "n": 18,
+     "views": 218,
+     "likes": 2,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 1,
+     "views": 2,
+     "likes": 0,
+     "comments": 0
+    }
+   },
+   "assamese": {
+    "handle": "@mokhtasr_as",
+    "subs": 2,
+    "views": 20,
+    "videos": 25,
+    "long": {
+     "n": 23,
+     "views": 18,
      "likes": 0,
      "comments": 0
     },
     "shorts": {
      "n": 2,
-     "views": 22,
+     "views": 4,
      "likes": 0,
      "comments": 0
     }
    },
-   "amharic": {
-    "handle": "@mokhtasr_am",
-    "subs": 4,
-    "views": 818,
-    "videos": 43,
+   "tamil": {
+    "handle": "@mokhtasr_ta",
+    "subs": 9,
+    "views": 719,
+    "videos": 37,
     "long": {
-     "n": 39,
-     "views": 26,
+     "n": 34,
+     "views": 102,
      "likes": 0,
      "comments": 0
     },
     "shorts": {
+     "n": 3,
+     "views": 1113,
+     "likes": 39,
+     "comments": 3
+    }
+   },
+   "kurdish": {
+    "handle": "@mokhtasr_ku",
+    "subs": 6,
+    "views": 387,
+    "videos": 42,
+    "long": {
+     "n": 38,
+     "views": 83,
+     "likes": 1,
+     "comments": 0
+    },
+    "shorts": {
      "n": 4,
-     "views": 911,
-     "likes": 16,
+     "views": 403,
+     "likes": 15,
+     "comments": 0
+    }
+   },
+   "german": {
+    "handle": "@mokhtasr_de",
+    "subs": 2,
+    "views": 87,
+    "videos": 33,
+    "long": {
+     "n": 31,
+     "views": 14,
+     "likes": 0,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 2,
+     "views": 76,
+     "likes": 2,
+     "comments": 0
+    }
+   },
+   "thai": {
+    "handle": "@mokhtasr_th",
+    "subs": 1,
+    "views": 57,
+    "videos": 27,
+    "long": {
+     "n": 25,
+     "views": 30,
+     "likes": 0,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 2,
+     "views": 40,
+     "likes": 1,
      "comments": 0
     }
    },
@@ -7165,345 +7345,21 @@
      "comments": 0
     }
    },
-   "khmer": {
-    "handle": "@mokhtasr_km",
-    "subs": 2,
-    "views": 53,
-    "videos": 32,
-    "long": {
-     "n": 31,
-     "views": 64,
-     "likes": 0,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 1,
-     "views": 0,
-     "likes": 0,
-     "comments": 0
-    }
-   },
-   "sinhala": {
-    "handle": "@mokhtasr_si",
-    "subs": 1,
-    "views": 20,
-    "videos": 18,
-    "long": {
-     "n": 17,
-     "views": 22,
-     "likes": 0,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 1,
-     "views": 0,
-     "likes": 0,
-     "comments": 0
-    }
-   },
-   "spanish": {
-    "handle": "@mokhtasr_es",
-    "subs": 1,
-    "views": 46,
-    "videos": 16,
-    "long": {
-     "n": 15,
-     "views": 26,
-     "likes": 0,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 1,
-     "views": 20,
-     "likes": 0,
-     "comments": 0
-    }
-   },
-   "tajik": {
-    "handle": "@mokhtasr_tg",
-    "subs": 0,
-    "views": 165,
-    "videos": 23,
-    "long": {
-     "n": 20,
-     "views": 126,
-     "likes": 1,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 3,
-     "views": 131,
-     "likes": 5,
-     "comments": 0
-    }
-   },
-   "hausa": {
-    "handle": "@mokhtasr_ha",
-    "subs": 5,
-    "views": 284,
-    "videos": 55,
-    "long": {
-     "n": 51,
-     "views": 287,
-     "likes": 5,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 4,
-     "views": 24,
-     "likes": 0,
-     "comments": 0
-    }
-   },
    "urdu": {
     "handle": "@mokhtasr_ur",
-    "subs": 4,
+    "subs": 5,
     "views": 369,
     "videos": 58,
     "long": {
      "n": 55,
-     "views": 139,
-     "likes": 3,
+     "views": 149,
+     "likes": 4,
      "comments": 1
     },
     "shorts": {
      "n": 3,
-     "views": 294,
+     "views": 301,
      "likes": 15,
-     "comments": 0
-    }
-   },
-   "assamese": {
-    "handle": "@mokhtasr_as",
-    "subs": 2,
-    "views": 20,
-    "videos": 25,
-    "long": {
-     "n": 23,
-     "views": 17,
-     "likes": 0,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 2,
-     "views": 4,
-     "likes": 0,
-     "comments": 0
-    }
-   },
-   "malayalam": {
-    "handle": "@mokhtasr_ml",
-    "subs": 12,
-    "views": 1527,
-    "videos": 31,
-    "long": {
-     "n": 28,
-     "views": 81,
-     "likes": 0,
-     "comments": 1
-    },
-    "shorts": {
-     "n": 3,
-     "views": 2825,
-     "likes": 39,
-     "comments": 0
-    }
-   },
-   "chinese": {
-    "handle": "@mokhtasr_zh",
-    "subs": 1,
-    "views": 30,
-    "videos": 43,
-    "long": {
-     "n": 39,
-     "views": 22,
-     "likes": 0,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 4,
-     "views": 13,
-     "likes": 2,
-     "comments": 0
-    }
-   },
-   "yoruba": {
-    "handle": "@mokhtasr_yo",
-    "subs": 0,
-    "views": 1,
-    "videos": 22,
-    "long": {
-     "n": 21,
-     "views": 1,
-     "likes": 0,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 1,
-     "views": 0,
-     "likes": 0,
-     "comments": 0
-    }
-   },
-   "bengali": {
-    "handle": "@mokhtasr_bn",
-    "subs": 2,
-    "views": 49,
-    "videos": 40,
-    "long": {
-     "n": 38,
-     "views": 21,
-     "likes": 0,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 2,
-     "views": 29,
-     "likes": 2,
-     "comments": 0
-    }
-   },
-   "kurdish": {
-    "handle": "@mokhtasr_ku",
-    "subs": 6,
-    "views": 387,
-    "videos": 42,
-    "long": {
-     "n": 38,
-     "views": 80,
-     "likes": 1,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 4,
-     "views": 396,
-     "likes": 15,
-     "comments": 0
-    }
-   },
-   "french": {
-    "handle": "@mokhtasr_fr",
-    "subs": 26,
-    "views": 741,
-    "videos": 73,
-    "long": {
-     "n": 69,
-     "views": 369,
-     "likes": 7,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 4,
-     "views": 1015,
-     "likes": 59,
-     "comments": 1
-    }
-   },
-   "filipino": {
-    "handle": "@mokhtasr_tl",
-    "subs": 1,
-    "views": 34,
-    "videos": 33,
-    "long": {
-     "n": 31,
-     "views": 10,
-     "likes": 1,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 2,
-     "views": 28,
-     "likes": 2,
-     "comments": 0
-    }
-   },
-   "arabic": {
-    "handle": "@mokhtasr_ar",
-    "subs": 119,
-    "views": 7964,
-    "videos": 145,
-    "long": {
-     "n": 141,
-     "views": 802,
-     "likes": 19,
-     "comments": 7
-    },
-    "shorts": {
-     "n": 5,
-     "views": 8214,
-     "likes": 385,
-     "comments": 8
-    }
-   },
-   "serbian": {
-    "handle": "@mokhtasr_sr",
-    "subs": 1,
-    "views": 60,
-    "videos": 30,
-    "long": {
-     "n": 27,
-     "views": 6,
-     "likes": 0,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 3,
-     "views": 55,
-     "likes": 1,
-     "comments": 0
-    }
-   },
-   "tamil": {
-    "handle": "@mokhtasr_ta",
-    "subs": 9,
-    "views": 719,
-    "videos": 37,
-    "long": {
-     "n": 34,
-     "views": 100,
-     "likes": 0,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 3,
-     "views": 1098,
-     "likes": 38,
-     "comments": 3
-    }
-   },
-   "malagasy": {
-    "handle": "@mokhtasr_mg",
-    "subs": 1,
-    "views": 104,
-    "videos": 21,
-    "long": {
-     "n": 19,
-     "views": 69,
-     "likes": 1,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 2,
-     "views": 102,
-     "likes": 8,
-     "comments": 0
-    }
-   },
-   "kyrgyz": {
-    "handle": "@mokhtasr_ky",
-    "subs": 5,
-    "views": 70,
-    "videos": 71,
-    "long": {
-     "n": 69,
-     "views": 70,
-     "likes": 2,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 2,
-     "views": 5,
-     "likes": 0,
      "comments": 0
     }
    },
@@ -7525,111 +7381,255 @@
      "comments": 0
     }
    },
-   "german": {
-    "handle": "@mokhtasr_de",
+   "amharic": {
+    "handle": "@mokhtasr_am",
+    "subs": 4,
+    "views": 818,
+    "videos": 43,
+    "long": {
+     "n": 39,
+     "views": 26,
+     "likes": 0,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 4,
+     "views": 917,
+     "likes": 16,
+     "comments": 0
+    }
+   },
+   "dutch": {
+    "handle": "@mokhtasr_nl",
     "subs": 2,
-    "views": 87,
+    "views": 68,
+    "videos": 34,
+    "long": {
+     "n": 32,
+     "views": 43,
+     "likes": 0,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 2,
+     "views": 35,
+     "likes": 0,
+     "comments": 0
+    }
+   },
+   "filipino": {
+    "handle": "@mokhtasr_tl",
+    "subs": 1,
+    "views": 34,
     "videos": 33,
     "long": {
      "n": 31,
+     "views": 10,
+     "likes": 1,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 2,
+     "views": 28,
+     "likes": 2,
+     "comments": 0
+    }
+   },
+   "italian": {
+    "handle": "@mokhtasr_it",
+    "subs": 0,
+    "views": 18,
+    "videos": 8,
+    "long": {
+     "n": 8,
+     "views": 18,
+     "likes": 0,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 0,
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    }
+   },
+   "uzbek": {
+    "handle": "@mokhtasr_uz",
+    "subs": 1,
+    "views": 32,
+    "videos": 10,
+    "long": {
+     "n": 9,
+     "views": 30,
+     "likes": 0,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 1,
+     "views": 15,
+     "likes": 0,
+     "comments": 0
+    }
+   },
+   "tajik": {
+    "handle": "@mokhtasr_tg",
+    "subs": 0,
+    "views": 165,
+    "videos": 23,
+    "long": {
+     "n": 20,
+     "views": 130,
+     "likes": 1,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 3,
+     "views": 146,
+     "likes": 5,
+     "comments": 0
+    }
+   },
+   "indonesian": {
+    "handle": "@mokhtasr_id",
+    "subs": 0,
+    "views": 291,
+    "videos": 21,
+    "long": {
+     "n": 20,
+     "views": 50,
+     "likes": 1,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 1,
+     "views": 257,
+     "likes": 14,
+     "comments": 0
+    }
+   },
+   "french": {
+    "handle": "@mokhtasr_fr",
+    "subs": 27,
+    "views": 741,
+    "videos": 73,
+    "long": {
+     "n": 69,
+     "views": 416,
+     "likes": 7,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 4,
+     "views": 1174,
+     "likes": 62,
+     "comments": 1
+    }
+   },
+   "russian": {
+    "handle": "@mokhtasr_ru",
+    "subs": 48,
+    "views": 4581,
+    "videos": 43,
+    "long": {
+     "n": 39,
+     "views": 70,
+     "likes": 0,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 4,
+     "views": 5571,
+     "likes": 389,
+     "comments": 12
+    }
+   },
+   "yoruba": {
+    "handle": "@mokhtasr_yo",
+    "subs": 0,
+    "views": 1,
+    "videos": 22,
+    "long": {
+     "n": 21,
+     "views": 7,
+     "likes": 0,
+     "comments": 0
+    },
+    "shorts": {
+     "n": 1,
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    }
+   },
+   "malayalam": {
+    "handle": "@mokhtasr_ml",
+    "subs": 12,
+    "views": 1527,
+    "videos": 31,
+    "long": {
+     "n": 28,
+     "views": 81,
+     "likes": 0,
+     "comments": 1
+    },
+    "shorts": {
+     "n": 3,
+     "views": 2849,
+     "likes": 39,
+     "comments": 0
+    }
+   },
+   "arabic": {
+    "handle": "@mokhtasr_ar",
+    "subs": 123,
+    "views": 7964,
+    "videos": 145,
+    "long": {
+     "n": 141,
+     "views": 836,
+     "likes": 19,
+     "comments": 7
+    },
+    "shorts": {
+     "n": 5,
+     "views": 8332,
+     "likes": 416,
+     "comments": 9
+    }
+   },
+   "nepali": {
+    "handle": "@mokhtasr_ne",
+    "subs": 1,
+    "views": 9,
+    "videos": 31,
+    "long": {
+     "n": 29,
      "views": 13,
      "likes": 0,
      "comments": 0
     },
     "shorts": {
      "n": 2,
-     "views": 75,
-     "likes": 2,
-     "comments": 0
-    }
-   },
-   "thai": {
-    "handle": "@mokhtasr_th",
-    "subs": 1,
-    "views": 57,
-    "videos": 27,
-    "long": {
-     "n": 25,
-     "views": 29,
-     "likes": 0,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 2,
-     "views": 40,
-     "likes": 1,
-     "comments": 0
-    }
-   },
-   "english": {
-    "handle": "@mokhtasr_en",
-    "subs": 5,
-    "views": 628,
-    "videos": 71,
-    "long": {
-     "n": 71,
-     "views": 157,
-     "likes": 4,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 2,
-     "views": 484,
-     "likes": 21,
-     "comments": 0
-    }
-   },
-   "albanian": {
-    "handle": "@mokhtasr_sq",
-    "subs": 1,
-    "views": 42,
-    "videos": 12,
-    "long": {
-     "n": 11,
-     "views": 43,
-     "likes": 1,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 1,
-     "views": 10,
-     "likes": 0,
-     "comments": 0
-    }
-   },
-   "pashto": {
-    "handle": "@mokhtasr_ps",
-    "subs": 4,
-    "views": 203,
-    "videos": 19,
-    "long": {
-     "n": 18,
-     "views": 210,
-     "likes": 2,
-     "comments": 0
-    },
-    "shorts": {
-     "n": 1,
-     "views": 2,
+     "views": 5,
      "likes": 0,
      "comments": 0
     }
    }
   },
   "totals": {
-   "subs": 297,
-   "views": 21164,
+   "subs": 315,
+   "views": 21201,
    "long": {
     "n": 1455,
-    "views": 3476,
-    "likes": 56,
+    "views": 3615,
+    "likes": 58,
     "comments": 12
    },
    "shorts": {
     "n": 102,
-    "views": 22902,
-    "likes": 1039,
-    "comments": 26
+    "views": 23965,
+    "likes": 1130,
+    "comments": 29
    }
   },
   "top_long": [
@@ -7655,7 +7655,7 @@
     "id": "6MiM1lKdn9o",
     "title": "سورة الفاتحة مع التفسير مكتوبة ومسموعة (مرئي) | المختصر في تفسير القرآن الكريم",
     "lang": "arabic_asmari",
-    "views": 57,
+    "views": 59,
     "likes": 1,
     "comments": 0,
     "published": "2026-11-20"
@@ -7664,7 +7664,7 @@
     "id": "Il1tgFYrj1w",
     "title": "التعريف بكتاب المختصر في تفسير القرآن الكريم | مقدمة السلسلة",
     "lang": "arabic",
-    "views": 47,
+    "views": 48,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-12"
@@ -7673,7 +7673,7 @@
     "id": "pxmV4FPC424",
     "title": "Gabatar da littafin «Al-Mukhtasar fi Tafsiril Kur'anil Karim» | Tafsiri da Hausa",
     "lang": "hausa",
-    "views": 46,
+    "views": 45,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-14"
@@ -7688,20 +7688,38 @@
     "published": "2026-11-12"
    },
    {
-    "id": "jc0-ng9gNZQ",
-    "title": "Présentation d'« Al-Mukhtasar fi Tafsir al-Qur'an al-Karim » | Tafsir en français",
-    "lang": "french",
-    "views": 34,
+    "id": "W3np2aTFM8o",
+    "title": "Introduction to Al-Mukhtasar fi Tafsir al-Quran al-Karim | Quran Tafsir in English",
+    "lang": "english",
+    "views": 37,
     "likes": 0,
     "comments": 0,
     "published": "2026-11-14"
    },
    {
-    "id": "W3np2aTFM8o",
-    "title": "Introduction to Al-Mukhtasar fi Tafsir al-Quran al-Karim | Quran Tafsir in English",
-    "lang": "english",
-    "views": 34,
+    "id": "a6nriKb4rfY",
+    "title": "Sourate An-Naba (La nouvelle) – Tafsir en français | Al-Mukhtasar",
+    "lang": "french",
+    "views": 36,
     "likes": 0,
+    "comments": 0,
+    "published": "2026-12-02"
+   },
+   {
+    "id": "jc0-ng9gNZQ",
+    "title": "Présentation d'« Al-Mukhtasar fi Tafsir al-Qur'an al-Karim » | Tafsir en français",
+    "lang": "french",
+    "views": 36,
+    "likes": 0,
+    "comments": 0,
+    "published": "2026-11-14"
+   },
+   {
+    "id": "gF_qZQkFPH4",
+    "title": "Sourate Al-Fâtiha (Prologue ou ouverture) – Tafsir en français | Al-Mukhtasar",
+    "lang": "french",
+    "views": 32,
+    "likes": 2,
     "comments": 0,
     "published": "2026-11-14"
    },
@@ -7715,13 +7733,13 @@
     "published": "2026-11-13"
    },
    {
-    "id": "gF_qZQkFPH4",
-    "title": "Sourate Al-Fâtiha (Prologue ou ouverture) – Tafsir en français | Al-Mukhtasar",
-    "lang": "french",
+    "id": "J3q80-D43f4",
+    "title": "سورۃ المجادلہ — اردو تفسیر | المختصر فی تفسیر القرآن الکریم",
+    "lang": "urdu",
     "views": 28,
-    "likes": 2,
+    "likes": 0,
     "comments": 0,
-    "published": "2026-11-14"
+    "published": "2026-11-29"
    },
    {
     "id": "MGzcWkwP4dg",
@@ -7749,24 +7767,6 @@
     "likes": 1,
     "comments": 0,
     "published": "2026-11-23"
-   },
-   {
-    "id": "J3q80-D43f4",
-    "title": "سورۃ المجادلہ — اردو تفسیر | المختصر فی تفسیر القرآن الکریم",
-    "lang": "urdu",
-    "views": 25,
-    "likes": 0,
-    "comments": 0,
-    "published": "2026-11-29"
-   },
-   {
-    "id": "3tYoLlEaTaE",
-    "title": "Tafsiri ya Suratul Fajri kwa Kiswahili | Al-Mukhtasar",
-    "lang": "swahili",
-    "views": 24,
-    "likes": 1,
-    "comments": 0,
-    "published": "2026-12-01"
    }
   ],
   "top_shorts": [
@@ -7774,8 +7774,8 @@
     "id": "mJjeSQsXQ0c",
     "title": "تفسير سورة الضحى مكتوب ومسموع (مرئي) | المختصر في تفسير القرآن الكريم #Shorts",
     "lang": "arabic",
-    "views": 2518,
-    "likes": 120,
+    "views": 2527,
+    "likes": 121,
     "comments": 1,
     "published": "2026-11-23"
    },
@@ -7783,7 +7783,7 @@
     "id": "-iwTSnXPKZQ",
     "title": "تفسير سورة الشرح مكتوب ومسموع (مرئي) | المختصر في تفسير القرآن الكريم #Shorts",
     "lang": "arabic",
-    "views": 1891,
+    "views": 1895,
     "likes": 102,
     "comments": 3,
     "published": "2026-11-24"
@@ -7792,8 +7792,8 @@
     "id": "3ZfDV3JnjQU",
     "title": "Сура «Ад-Духа» («Утро») — тафсир на русском | Мухтасар тафсир #Shorts",
     "lang": "russian",
-    "views": 1874,
-    "likes": 122,
+    "views": 1877,
+    "likes": 123,
     "comments": 2,
     "published": "2026-11-24"
    },
@@ -7801,16 +7801,25 @@
     "id": "RYzsH2l7Z_o",
     "title": "Сура «Аш-Шарх» («Раскрытие») — тафсир на русском | Мухтасар тафсир #Shorts",
     "lang": "russian",
-    "views": 1772,
-    "likes": 131,
+    "views": 1848,
+    "likes": 143,
     "comments": 3,
     "published": "2026-11-30"
+   },
+   {
+    "id": "14NxmPfiYpM",
+    "title": "Сура «Ат-Тин» («Смоковница») — тафсир на русском | Мухтасар тафсир #Shorts",
+    "lang": "russian",
+    "views": 1484,
+    "likes": 102,
+    "comments": 6,
+    "published": "2026-12-01"
    },
    {
     "id": "5iKYTrHQdkg",
     "title": "സൂറത്തുള്ളുഹാ തഫ്സീർ മലയാളം | അൽ മുഖ്തസർ #Shorts",
     "lang": "malayalam",
-    "views": 1466,
+    "views": 1477,
     "likes": 23,
     "comments": 0,
     "published": "2026-12-01"
@@ -7819,7 +7828,7 @@
     "id": "BzbWsRtFHz8",
     "title": "സൂറത്തുശ്ശർഹ് തഫ്സീർ മലയാളം | അൽ മുഖ്തസർ #Shorts",
     "lang": "malayalam",
-    "views": 1345,
+    "views": 1358,
     "likes": 16,
     "comments": 0,
     "published": "2026-12-02"
@@ -7828,10 +7837,19 @@
     "id": "PebL4Bs7DBg",
     "title": "سورة الضحى مع التفسير مكتوبة ومسموعة (مرئي) | المختصر في تفسير القرآن الكريم #Shorts",
     "lang": "arabic",
-    "views": 1336,
+    "views": 1344,
     "likes": 64,
     "comments": 2,
     "published": "2026-11-23"
+   },
+   {
+    "id": "NBBYM650yr8",
+    "title": "تفسير سورة التين مكتوب ومسموع (مرئي) | المختصر في تفسير القرآن الكريم #Shorts",
+    "lang": "arabic",
+    "views": 1310,
+    "likes": 69,
+    "comments": 1,
+    "published": "2026-12-01"
    },
    {
     "id": "QVipmC_KU7I",
@@ -7843,29 +7861,11 @@
     "published": "2026-11-24"
    },
    {
-    "id": "14NxmPfiYpM",
-    "title": "Сура «Ат-Тин» («Смоковница») — тафсир на русском | Мухтасар тафсир #Shorts",
-    "lang": "russian",
-    "views": 1228,
-    "likes": 72,
-    "comments": 5,
-    "published": "2026-12-01"
-   },
-   {
-    "id": "NBBYM650yr8",
-    "title": "تفسير سورة التين مكتوب ومسموع (مرئي) | المختصر في تفسير القرآن الكريم #Shorts",
-    "lang": "arabic",
-    "views": 1213,
-    "likes": 39,
-    "comments": 0,
-    "published": "2026-12-01"
-   },
-   {
     "id": "OmFmiSG4jr4",
     "title": "Sourate Al-Qadr (La destinée) – Tafsir en français | Al-Mukhtasar #Shorts",
     "lang": "french",
-    "views": 761,
-    "likes": 47,
+    "views": 877,
+    "likes": 49,
     "comments": 1,
     "published": "2026-12-02"
    },
@@ -7891,7 +7891,7 @@
     "id": "KlihBGB8RMM",
     "title": "அத்தியாயம்: அஷ்ஷர்ஹு (விரிவாக்குதல்) — தமிழ் தஃப்ஸீர் (தெளிவுரை) | அல்-முக்தஸர் #Shorts",
     "lang": "tamil",
-    "views": 468,
+    "views": 476,
     "likes": 12,
     "comments": 1,
     "published": "2026-12-02"
@@ -7900,228 +7900,30 @@
     "id": "rgP_Zdt5S2o",
     "title": "Сура «Аль-Кадр» («Предопределение») — тафсир на русском | Мухтасар тафсир #Shorts",
     "lang": "russian",
-    "views": 321,
-    "likes": 18,
-    "comments": 0,
+    "views": 362,
+    "likes": 21,
+    "comments": 1,
     "published": "2026-12-02"
    }
   ],
   "surah": {
-   "106": {
-    "n": 22,
-    "views": 34,
-    "likes": 0,
-    "comments": 0
+   "114": {
+    "n": 19,
+    "views": 73,
+    "likes": 3,
+    "comments": 1
    },
-   "105": {
-    "n": 23,
-    "views": 28,
-    "likes": 0,
-    "comments": 0
-   },
-   "104": {
-    "n": 22,
-    "views": 26,
-    "likes": 0,
-    "comments": 0
-   },
-   "103": {
-    "n": 26,
-    "views": 36,
-    "likes": 0,
-    "comments": 0
-   },
-   "102": {
-    "n": 27,
-    "views": 61,
-    "likes": 0,
-    "comments": 0
-   },
-   "101": {
-    "n": 28,
-    "views": 45,
-    "likes": 0,
-    "comments": 0
-   },
-   "100": {
-    "n": 28,
+   "113": {
+    "n": 18,
     "views": 36,
     "likes": 1,
-    "comments": 0
-   },
-   "99": {
-    "n": 29,
-    "views": 29,
-    "likes": 1,
-    "comments": 0
-   },
-   "98": {
-    "n": 32,
-    "views": 63,
-    "likes": 0,
-    "comments": 0
-   },
-   "97": {
-    "n": 33,
-    "views": 38,
-    "likes": 1,
-    "comments": 0
-   },
-   "96": {
-    "n": 33,
-    "views": 44,
-    "likes": 2,
-    "comments": 0
-   },
-   "95": {
-    "n": 34,
-    "views": 41,
-    "likes": 0,
-    "comments": 0
-   },
-   "94": {
-    "n": 36,
-    "views": 60,
-    "likes": 0,
-    "comments": 0
-   },
-   "93": {
-    "n": 35,
-    "views": 53,
-    "likes": 1,
-    "comments": 0
-   },
-   "92": {
-    "n": 37,
-    "views": 65,
-    "likes": 0,
-    "comments": 0
-   },
-   "91": {
-    "n": 38,
-    "views": 64,
-    "likes": 0,
-    "comments": 0
-   },
-   "90": {
-    "n": 39,
-    "views": 86,
-    "likes": 1,
-    "comments": 0
-   },
-   "89": {
-    "n": 37,
-    "views": 99,
-    "likes": 3,
-    "comments": 0
-   },
-   "88": {
-    "n": 37,
-    "views": 61,
-    "likes": 3,
-    "comments": 0
-   },
-   "87": {
-    "n": 39,
-    "views": 42,
-    "likes": 2,
-    "comments": 0
-   },
-   "86": {
-    "n": 40,
-    "views": 67,
-    "likes": 2,
-    "comments": 0
-   },
-   "85": {
-    "n": 39,
-    "views": 118,
-    "likes": 3,
-    "comments": 0
-   },
-   "84": {
-    "n": 42,
-    "views": 116,
-    "likes": 1,
-    "comments": 0
-   },
-   "83": {
-    "n": 43,
-    "views": 99,
-    "likes": 3,
-    "comments": 1
-   },
-   "82": {
-    "n": 44,
-    "views": 94,
-    "likes": 1,
-    "comments": 2
-   },
-   "81": {
-    "n": 44,
-    "views": 74,
-    "likes": 1,
-    "comments": 0
-   },
-   "80": {
-    "n": 44,
-    "views": 100,
-    "likes": 5,
-    "comments": 1
-   },
-   "79": {
-    "n": 44,
-    "views": 110,
-    "likes": 0,
-    "comments": 1
-   },
-   "78": {
-    "n": 44,
-    "views": 139,
-    "likes": 2,
     "comments": 0
    },
    "112": {
     "n": 44,
-    "views": 188,
+    "views": 189,
     "likes": 1,
     "comments": 1
-   },
-   "1": {
-    "n": 44,
-    "views": 472,
-    "likes": 11,
-    "comments": 3
-   },
-   "114": {
-    "n": 19,
-    "views": 68,
-    "likes": 2,
-    "comments": 1
-   },
-   "109": {
-    "n": 21,
-    "views": 38,
-    "likes": 0,
-    "comments": 0
-   },
-   "108": {
-    "n": 17,
-    "views": 29,
-    "likes": 0,
-    "comments": 0
-   },
-   "107": {
-    "n": 17,
-    "views": 21,
-    "likes": 0,
-    "comments": 0
-   },
-   "113": {
-    "n": 18,
-    "views": 37,
-    "likes": 1,
-    "comments": 0
    },
    "111": {
     "n": 18,
@@ -8135,117 +7937,237 @@
     "likes": 0,
     "comments": 0
    },
-   "57": {
-    "n": 7,
-    "views": 16,
-    "likes": 1,
-    "comments": 1
-   },
-   "56": {
-    "n": 4,
-    "views": 6,
+   "109": {
+    "n": 21,
+    "views": 38,
     "likes": 0,
     "comments": 0
    },
-   "55": {
-    "n": 7,
-    "views": 17,
+   "108": {
+    "n": 17,
+    "views": 28,
     "likes": 0,
     "comments": 0
    },
-   "54": {
-    "n": 7,
-    "views": 12,
+   "107": {
+    "n": 17,
+    "views": 21,
     "likes": 0,
     "comments": 0
    },
-   "53": {
-    "n": 7,
-    "views": 9,
-    "likes": 0,
-    "comments": 0
-   },
-   "52": {
-    "n": 6,
-    "views": 6,
-    "likes": 0,
-    "comments": 0
-   },
-   "51": {
-    "n": 7,
-    "views": 8,
-    "likes": 0,
-    "comments": 0
-   },
-   "50": {
-    "n": 6,
-    "views": 14,
-    "likes": 0,
-    "comments": 0
-   },
-   "49": {
-    "n": 6,
-    "views": 11,
-    "likes": 0,
-    "comments": 0
-   },
-   "48": {
-    "n": 5,
-    "views": 12,
-    "likes": 0,
-    "comments": 0
-   },
-   "47": {
-    "n": 6,
-    "views": 12,
-    "likes": 0,
-    "comments": 0
-   },
-   "46": {
-    "n": 6,
+   "106": {
+    "n": 22,
     "views": 33,
     "likes": 0,
     "comments": 0
    },
+   "105": {
+    "n": 23,
+    "views": 28,
+    "likes": 0,
+    "comments": 0
+   },
+   "104": {
+    "n": 22,
+    "views": 28,
+    "likes": 0,
+    "comments": 0
+   },
+   "103": {
+    "n": 26,
+    "views": 37,
+    "likes": 0,
+    "comments": 0
+   },
+   "102": {
+    "n": 27,
+    "views": 60,
+    "likes": 0,
+    "comments": 0
+   },
+   "101": {
+    "n": 28,
+    "views": 39,
+    "likes": 0,
+    "comments": 0
+   },
+   "100": {
+    "n": 28,
+    "views": 39,
+    "likes": 1,
+    "comments": 0
+   },
+   "99": {
+    "n": 29,
+    "views": 34,
+    "likes": 1,
+    "comments": 0
+   },
+   "98": {
+    "n": 32,
+    "views": 64,
+    "likes": 0,
+    "comments": 0
+   },
+   "97": {
+    "n": 33,
+    "views": 38,
+    "likes": 1,
+    "comments": 0
+   },
+   "96": {
+    "n": 33,
+    "views": 50,
+    "likes": 2,
+    "comments": 0
+   },
+   "95": {
+    "n": 34,
+    "views": 44,
+    "likes": 0,
+    "comments": 0
+   },
+   "94": {
+    "n": 36,
+    "views": 60,
+    "likes": 0,
+    "comments": 0
+   },
+   "93": {
+    "n": 35,
+    "views": 52,
+    "likes": 1,
+    "comments": 0
+   },
+   "92": {
+    "n": 37,
+    "views": 66,
+    "likes": 0,
+    "comments": 0
+   },
+   "91": {
+    "n": 38,
+    "views": 66,
+    "likes": 0,
+    "comments": 0
+   },
+   "84": {
+    "n": 42,
+    "views": 125,
+    "likes": 1,
+    "comments": 0
+   },
+   "83": {
+    "n": 43,
+    "views": 110,
+    "likes": 3,
+    "comments": 1
+   },
+   "82": {
+    "n": 44,
+    "views": 95,
+    "likes": 1,
+    "comments": 2
+   },
+   "81": {
+    "n": 44,
+    "views": 77,
+    "likes": 1,
+    "comments": 0
+   },
+   "80": {
+    "n": 44,
+    "views": 104,
+    "likes": 5,
+    "comments": 1
+   },
+   "90": {
+    "n": 39,
+    "views": 95,
+    "likes": 1,
+    "comments": 0
+   },
+   "89": {
+    "n": 37,
+    "views": 106,
+    "likes": 3,
+    "comments": 0
+   },
+   "88": {
+    "n": 37,
+    "views": 62,
+    "likes": 3,
+    "comments": 0
+   },
+   "87": {
+    "n": 39,
+    "views": 50,
+    "likes": 2,
+    "comments": 0
+   },
+   "86": {
+    "n": 40,
+    "views": 68,
+    "likes": 2,
+    "comments": 0
+   },
+   "79": {
+    "n": 44,
+    "views": 113,
+    "likes": 0,
+    "comments": 1
+   },
+   "78": {
+    "n": 44,
+    "views": 158,
+    "likes": 2,
+    "comments": 0
+   },
+   "1": {
+    "n": 44,
+    "views": 484,
+    "likes": 11,
+    "comments": 3
+   },
+   "85": {
+    "n": 39,
+    "views": 122,
+    "likes": 3,
+    "comments": 0
+   },
    "77": {
     "n": 6,
-    "views": 15,
+    "views": 18,
     "likes": 0,
     "comments": 0
    },
    "66": {
     "n": 6,
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0
    },
    "65": {
     "n": 6,
-    "views": 5,
-    "likes": 0,
+    "views": 10,
+    "likes": 1,
     "comments": 0
    },
    "64": {
     "n": 6,
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0
    },
-   "63": {
+   "46": {
     "n": 6,
-    "views": 11,
-    "likes": 1,
-    "comments": 0
-   },
-   "62": {
-    "n": 6,
-    "views": 5,
+    "views": 38,
     "likes": 0,
     "comments": 0
    },
    "61": {
     "n": 6,
-    "views": 8,
+    "views": 10,
     "likes": 0,
     "comments": 0
    },
@@ -8263,37 +8185,103 @@
    },
    "58": {
     "n": 6,
-    "views": 32,
+    "views": 35,
     "likes": 1,
+    "comments": 0
+   },
+   "57": {
+    "n": 7,
+    "views": 18,
+    "likes": 1,
+    "comments": 1
+   },
+   "55": {
+    "n": 7,
+    "views": 14,
+    "likes": 0,
+    "comments": 0
+   },
+   "54": {
+    "n": 7,
+    "views": 8,
+    "likes": 0,
+    "comments": 0
+   },
+   "53": {
+    "n": 7,
+    "views": 7,
+    "likes": 0,
+    "comments": 0
+   },
+   "52": {
+    "n": 6,
+    "views": 3,
+    "likes": 0,
+    "comments": 0
+   },
+   "51": {
+    "n": 7,
+    "views": 6,
+    "likes": 0,
+    "comments": 0
+   },
+   "50": {
+    "n": 6,
+    "views": 11,
+    "likes": 0,
+    "comments": 0
+   },
+   "49": {
+    "n": 6,
+    "views": 11,
+    "likes": 0,
+    "comments": 0
+   },
+   "47": {
+    "n": 6,
+    "views": 10,
+    "likes": 0,
+    "comments": 0
+   },
+   "63": {
+    "n": 6,
+    "views": 11,
+    "likes": 1,
+    "comments": 0
+   },
+   "62": {
+    "n": 6,
+    "views": 5,
+    "likes": 0,
     "comments": 0
    },
    "76": {
     "n": 5,
-    "views": 35,
+    "views": 36,
     "likes": 1,
     "comments": 0
    },
    "75": {
     "n": 5,
-    "views": 11,
+    "views": 12,
     "likes": 1,
     "comments": 0
    },
    "74": {
     "n": 5,
-    "views": 13,
+    "views": 14,
     "likes": 1,
     "comments": 0
    },
    "73": {
     "n": 5,
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0
    },
    "72": {
     "n": 5,
-    "views": 10,
+    "views": 11,
     "likes": 0,
     "comments": 0
    },
@@ -8305,25 +8293,37 @@
    },
    "70": {
     "n": 5,
-    "views": 10,
+    "views": 11,
     "likes": 0,
     "comments": 0
    },
    "69": {
     "n": 5,
-    "views": 10,
+    "views": 11,
     "likes": 0,
     "comments": 0
    },
    "68": {
     "n": 5,
-    "views": 11,
+    "views": 15,
     "likes": 1,
     "comments": 1
    },
    "67": {
     "n": 5,
-    "views": 8,
+    "views": 12,
+    "likes": 0,
+    "comments": 0
+   },
+   "56": {
+    "n": 4,
+    "views": 6,
+    "likes": 0,
+    "comments": 0
+   },
+   "48": {
+    "n": 5,
+    "views": 12,
     "likes": 0,
     "comments": 0
    }
