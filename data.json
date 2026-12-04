@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-12-04 00:15:33",
+ "built": "2026-12-04 06:26:01",
  "date": "4 ديسمبر 2026",
  "pub": [
   {
@@ -73,9 +73,9 @@
    "kind": "dar",
    "n": 55,
    "playlist": "PLL1zhhkKQzs0",
-   "fatiha": "duiilMWiURs",
+   "fatiha": "R6Dr374hVDc",
    "intro": "QJ9DGQvnvc4",
-   "thumb": "duiilMWiURs",
+   "thumb": "R6Dr374hVDc",
    "ready": true
   },
   {
@@ -226,6 +226,21 @@
    "fatiha": "f-rRdpvLFXQ",
    "intro": "1D9mbpnob0s",
    "thumb": "f-rRdpvLFXQ",
+   "ready": true
+  },
+  {
+   "code": "fulani",
+   "ar": "الفلاتية",
+   "native": "Fulfulde",
+   "handle": "@mokhtasr_ff",
+   "dir": "ltr",
+   "iso": "ff",
+   "kind": "silent",
+   "n": 38,
+   "playlist": "PLaL4oR3N8SNU",
+   "fatiha": "tYBuRxTtreY",
+   "intro": null,
+   "thumb": "tYBuRxTtreY",
    "ready": true
   },
   {
@@ -421,21 +436,6 @@
    "fatiha": "Gf-gkymb5Tg",
    "intro": "UwjuHCsEiME",
    "thumb": "Gf-gkymb5Tg",
-   "ready": true
-  },
-  {
-   "code": "fulani",
-   "ar": "الفلاتية",
-   "native": "Fulfulde",
-   "handle": "@mokhtasr_ff",
-   "dir": "ltr",
-   "iso": "ff",
-   "kind": "silent",
-   "n": 28,
-   "playlist": "PLaL4oR3N8SNU",
-   "fatiha": "tYBuRxTtreY",
-   "intro": null,
-   "thumb": "tYBuRxTtreY",
    "ready": true
   },
   {
@@ -1310,7 +1310,7 @@
    ],
    [
     1,
-    "duiilMWiURs"
+    "R6Dr374hVDc"
    ],
    [
     51,
@@ -1382,19 +1382,19 @@
    ],
    [
     79,
-    "YymkTXCBdww"
+    "E3tErVT0TeY"
    ],
    [
     80,
-    "HyF9Dfiwppc"
+    "mUcLgsFd5Kk"
    ],
    [
     81,
-    "vJoT6IE-R1g"
+    "CTZHEkdgoKo"
    ],
    [
     82,
-    "Z1_ehUKLb_g"
+    "s1yiuamOGVQ"
    ],
    [
     83,
@@ -1402,27 +1402,27 @@
    ],
    [
     84,
-    "ujaRbtzdvaU"
+    "Y4b1AgbNHPE"
    ],
    [
     85,
-    "9VAAvQoye0Q"
+    "sGFtAx0zLwA"
    ],
    [
     86,
-    "dkfr7ZY58k0"
+    "wFqof5wcBpA"
    ],
    [
     87,
-    "a0y_o4ZCJCc"
+    "jpkv-4LoGWw"
    ],
    [
     88,
-    "cFBWXgqQU3A"
+    "V6Lo8-0zjX4"
    ],
    [
     89,
-    "6YLI5yu7g1s"
+    "1uhCui01mTw"
    ],
    [
     90,
@@ -6837,8 +6837,48 @@
     "gOw_-QsLgMw"
    ],
    [
+    104,
+    "jxCgtz7g7Yk"
+   ],
+   [
+    105,
+    "0IHNvE2j3fw"
+   ],
+   [
+    106,
+    "5ybs2_yOoas"
+   ],
+   [
+    107,
+    "SY0nT0yivB4"
+   ],
+   [
+    108,
+    "bZ73b_EOaW0"
+   ],
+   [
+    109,
+    "DNs77rYRxJ4"
+   ],
+   [
+    110,
+    "mAUFtxMTMfY"
+   ],
+   [
+    111,
+    "Wc-Z5ljOgP4"
+   ],
+   [
     112,
     "C9GKlJsOo44"
+   ],
+   [
+    113,
+    "w69cipz56WA"
+   ],
+   [
+    114,
+    "PvaYLP2GNXE"
    ]
   ],
   "arabic_asmari": [
