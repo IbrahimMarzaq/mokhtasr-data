@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-12-04 11:17:34",
+ "built": "2026-12-04 11:27:48",
  "date": "4 ديسمبر 2026",
  "pub": [
   {
@@ -139,6 +139,21 @@
    "ready": true
   },
   {
+   "code": "bosnian",
+   "ar": "البوسنية",
+   "native": "Bosanski",
+   "handle": "@mokhtasr_bs",
+   "dir": "ltr",
+   "iso": "bs",
+   "kind": "tts",
+   "n": 39,
+   "playlist": "PLOrUE1gkBIEc",
+   "fatiha": "71Oxa_LgPO0",
+   "intro": "qWHO0C5G3Xo",
+   "thumb": "71Oxa_LgPO0",
+   "ready": true
+  },
+  {
    "code": "tamil",
    "ar": "التاميلية",
    "native": "தமிழ்",
@@ -259,21 +274,6 @@
    "ready": true
   },
   {
-   "code": "bosnian",
-   "ar": "البوسنية",
-   "native": "Bosanski",
-   "handle": "@mokhtasr_bs",
-   "dir": "ltr",
-   "iso": "bs",
-   "kind": "tts",
-   "n": 37,
-   "playlist": "PLOrUE1gkBIEc",
-   "fatiha": "71Oxa_LgPO0",
-   "intro": "qWHO0C5G3Xo",
-   "thumb": "71Oxa_LgPO0",
-   "ready": true
-  },
-  {
    "code": "dutch",
    "ar": "الهولندية",
    "native": "Nederlands",
@@ -281,7 +281,7 @@
    "dir": "ltr",
    "iso": "nl",
    "kind": "tts",
-   "n": 37,
+   "n": 38,
    "playlist": "PLayAWM3u50hs",
    "fatiha": "wHjdMmyNhQo",
    "intro": "mm-EQvn-FF8",
@@ -296,7 +296,7 @@
    "dir": "ltr",
    "iso": "de",
    "kind": "tts",
-   "n": 35,
+   "n": 36,
    "playlist": "PLbSFpGoqv0fY",
    "fatiha": "GrW3p2BaA_M",
    "intro": "sMk3-un0Eqk",
@@ -311,7 +311,7 @@
    "dir": "ltr",
    "iso": "km",
    "kind": "tts",
-   "n": 35,
+   "n": 36,
    "playlist": "PLZBqSPQuulaE",
    "fatiha": "9QrEPXnZrrc",
    "intro": "7wLoE20aqAs",
@@ -326,7 +326,7 @@
    "dir": "ltr",
    "iso": "tl",
    "kind": "tts",
-   "n": 35,
+   "n": 36,
    "playlist": "PLIOXY1Rbzi98",
    "fatiha": "T6ILk46Iwvk",
    "intro": "JIqNMNpnuLw",
@@ -341,7 +341,7 @@
    "dir": "ltr",
    "iso": "ak",
    "kind": "silent",
-   "n": 34,
+   "n": 35,
    "playlist": "PLGuzPWKD8vMs",
    "fatiha": "w6OMqXL0G5I",
    "intro": null,
@@ -356,7 +356,7 @@
    "dir": "ltr",
    "iso": "ne",
    "kind": "tts",
-   "n": 34,
+   "n": 35,
    "playlist": "PLUNVy9abxz0k",
    "fatiha": "6d2NsnOfeFs",
    "intro": "jmdcl7NPwkk",
@@ -371,7 +371,7 @@
    "dir": "ltr",
    "iso": "ml",
    "kind": "tts",
-   "n": 33,
+   "n": 34,
    "playlist": "PLHYPsBbrklfY",
    "fatiha": "A_zyYAJRFfM",
    "intro": "tCn558fVYx8",
@@ -386,7 +386,7 @@
    "dir": "ltr",
    "iso": "pt",
    "kind": "tts",
-   "n": 32,
+   "n": 33,
    "playlist": "PLPpunjjO1PkE",
    "fatiha": "NY2H_au6Y48",
    "intro": "J4o0CV1W_2w",
@@ -401,7 +401,7 @@
    "dir": "ltr",
    "iso": "sw",
    "kind": "tts",
-   "n": 32,
+   "n": 33,
    "playlist": "PLKYg3Ee5nxtI",
    "fatiha": "jo1nMlGuWpk",
    "intro": "JybvZ-R9WGM",
@@ -416,7 +416,7 @@
    "dir": "ltr",
    "iso": "sr",
    "kind": "tts",
-   "n": 32,
+   "n": 33,
    "playlist": "PLExhOrvpGjyg",
    "fatiha": "pZv0-D45m-Y",
    "intro": "dw0iMfIQ8tM",
@@ -431,7 +431,7 @@
    "dir": "ltr",
    "iso": "th",
    "kind": "tts",
-   "n": 30,
+   "n": 31,
    "playlist": "PLJ7Qi4D2Oyw8",
    "fatiha": "Gf-gkymb5Tg",
    "intro": "UwjuHCsEiME",
@@ -446,7 +446,7 @@
    "dir": "ltr",
    "iso": "as",
    "kind": "tts",
-   "n": 28,
+   "n": 30,
    "playlist": "PLZTBwdHU-WhE",
    "fatiha": "hbi4Y1PBw8g",
    "intro": "pXxoaCo75ZE",
@@ -461,7 +461,7 @@
    "dir": "ltr",
    "iso": "tr",
    "kind": "tts",
-   "n": 27,
+   "n": 28,
    "playlist": "PLECTblZYvlAU",
    "fatiha": "lI7yPmOrDbg",
    "intro": "DQl2TbNByNU",
@@ -476,7 +476,7 @@
    "dir": "rtl",
    "iso": "ug",
    "kind": "silent",
-   "n": 26,
+   "n": 27,
    "playlist": "PLXLQlUcP4pZs",
    "fatiha": "noMKe3BWtfE",
    "intro": null,
@@ -491,7 +491,7 @@
    "dir": "ltr",
    "iso": "yo",
    "kind": "silent",
-   "n": 26,
+   "n": 27,
    "playlist": "PLRaXykLzZBik",
    "fatiha": "Ox6NTBHU_Z8",
    "intro": null,
@@ -506,7 +506,7 @@
    "dir": "ltr",
    "iso": "id",
    "kind": "tts",
-   "n": 25,
+   "n": 26,
    "playlist": "PLQoe4XH4xU5I",
    "fatiha": "6dIvGPLuUoM",
    "intro": "Y79yNdsrlPE",
@@ -521,7 +521,7 @@
    "dir": "ltr",
    "iso": "tg",
    "kind": "silent",
-   "n": 25,
+   "n": 26,
    "playlist": "PLdR8O4yOqOG8",
    "fatiha": "2tYgh-trAas",
    "intro": null,
@@ -536,7 +536,7 @@
    "dir": "ltr",
    "iso": "lg",
    "kind": "silent",
-   "n": 24,
+   "n": 25,
    "playlist": "PLZ5kPUlx_9MI",
    "fatiha": "cZCxDgBCeGY",
    "intro": null,
@@ -551,7 +551,7 @@
    "dir": "ltr",
    "iso": "mg",
    "kind": "silent",
-   "n": 24,
+   "n": 25,
    "playlist": "PLV77hDsqiS8s",
    "fatiha": "aCaK9cocdrA",
    "intro": null,
@@ -566,7 +566,7 @@
    "dir": "rtl",
    "iso": "ps",
    "kind": "tts",
-   "n": 22,
+   "n": 23,
    "playlist": "PLYyocjRW0Jhw",
    "fatiha": "CcIPqLASzC8",
    "intro": "x-dZ_32BMCE",
@@ -581,7 +581,7 @@
    "dir": "ltr",
    "iso": "si",
    "kind": "tts",
-   "n": 22,
+   "n": 23,
    "playlist": "PLCbdtO6II5NQ",
    "fatiha": "AyAJqQRgUmM",
    "intro": "WTN4Ioij8gQ",
@@ -596,11 +596,26 @@
    "dir": "ltr",
    "iso": "sq",
    "kind": "tts",
-   "n": 16,
+   "n": 18,
    "playlist": "PLDpH9_Gjb4p8",
    "fatiha": "9SfWKwxsD3Q",
    "intro": "nsuwkSqAblI",
    "thumb": "9SfWKwxsD3Q",
+   "ready": true
+  },
+  {
+   "code": "uzbek",
+   "ar": "الأوزبكية",
+   "native": "O‘zbekcha",
+   "handle": "@mokhtasr_uz",
+   "dir": "ltr",
+   "iso": "uz",
+   "kind": "tts",
+   "n": 15,
+   "playlist": "PLBF4bf5yadXk",
+   "fatiha": "0_SEDDsSGPo",
+   "intro": "_1fb7S7LVWw",
+   "thumb": "0_SEDDsSGPo",
    "ready": true
   },
   {
@@ -616,21 +631,6 @@
    "fatiha": "-qiu54j_5QU",
    "intro": "PvkyTeVqnYU",
    "thumb": "-qiu54j_5QU",
-   "ready": true
-  },
-  {
-   "code": "uzbek",
-   "ar": "الأوزبكية",
-   "native": "O‘zbekcha",
-   "handle": "@mokhtasr_uz",
-   "dir": "ltr",
-   "iso": "uz",
-   "kind": "tts",
-   "n": 14,
-   "playlist": "PLBF4bf5yadXk",
-   "fatiha": "0_SEDDsSGPo",
-   "intro": "_1fb7S7LVWw",
-   "thumb": "0_SEDDsSGPo",
    "ready": true
   },
   {
@@ -1307,6 +1307,10 @@
     "i6PSsQ8wZuU"
    ],
    [
+    102,
+    "G5H-y9CuJyI"
+   ],
+   [
     112,
     "G9NqSL__SF0"
    ]
@@ -1434,39 +1438,39 @@
    ],
    [
     90,
-    "Bl5dG20GomA"
+    "BApeRB2lOqA"
    ],
    [
     91,
-    "tl_JWC114G4"
+    "yJ0UDGqV24w"
    ],
    [
     92,
-    "Sub6L7qyZtI"
+    "OxE-KvBmIeM"
    ],
    [
     93,
-    "pLYONqk5-6A"
+    "HBuTbxq2Qg4"
    ],
    [
     94,
-    "EVK3ZcNG2wY"
+    "mXMh-wRuLUk"
    ],
    [
     95,
-    "0jkazDGSJcQ"
+    "X3ioGkd2Jww"
    ],
    [
     96,
-    "2-kVQ6HQSmw"
+    "Fw-xo2c_e_s"
    ],
    [
     97,
-    "U4fI4UyhlTg"
+    "l6PL7LQQAms"
    ],
    [
     98,
-    "4ofhu8aHlFk"
+    "nv8vmlZ1h9M"
    ],
    [
     99,
@@ -3145,6 +3149,14 @@
     "XgQlsDWHirI"
    ],
    [
+    98,
+    "2Jw-mnpl5Dk"
+   ],
+   [
+    99,
+    "tqldxuBIldA"
+   ],
+   [
     109,
     "G0V1l48jYy4"
    ],
@@ -3629,6 +3641,14 @@
    [
     112,
     "NWtuB-QDbeU"
+   ],
+   [
+    113,
+    "3qCzl4FdbrY"
+   ],
+   [
+    114,
+    "cw2deXHFixg"
    ]
   ],
   "chinese": [
@@ -3937,6 +3957,10 @@
    [
     112,
     "ncQ-iZPR0fY"
+   ],
+   [
+    113,
+    "kL6VMgoia3k"
    ]
   ],
   "filipino": [
@@ -4075,6 +4099,10 @@
    [
     109,
     "2mtWD7LJmCo"
+   ],
+   [
+    110,
+    "R2628ZGmxMU"
    ],
    [
     112,
@@ -4217,6 +4245,10 @@
    [
     109,
     "S-My-WoFCag"
+   ],
+   [
+    110,
+    "6V7rQVmhVuU"
    ],
    [
     112,
@@ -4507,6 +4539,10 @@
     "WqC-cdfUhps"
    ],
    [
+    108,
+    "xu9qVp1MLeo"
+   ],
+   [
     112,
     "B4Vm6jKXuyw"
    ]
@@ -4645,6 +4681,10 @@
     "3aMPeuKlHFQ"
    ],
    [
+    109,
+    "OwWhkPgODrs"
+   ],
+   [
     112,
     "FsbuE4FhIvU"
    ]
@@ -4733,6 +4773,10 @@
    [
     96,
     "EHvHguFbJ3M"
+   ],
+   [
+    97,
+    "qf2U1r8g2jQ"
    ],
    [
     112,
@@ -4865,6 +4909,10 @@
     "zDsg-9BU0oQ"
    ],
    [
+    107,
+    "8aA6JdXrYuE"
+   ],
+   [
     112,
     "oReImbZkSFc"
    ]
@@ -4995,6 +5043,10 @@
     "-ce2CAiPiXA"
    ],
    [
+    107,
+    "Uqs0wxE3gkI"
+   ],
+   [
     112,
     "WmfbUBz_QNk"
    ]
@@ -5083,6 +5135,10 @@
    [
     96,
     "cYzBWzABjpA"
+   ],
+   [
+    97,
+    "lZBFuouK9Uw"
    ],
    [
     112,
@@ -5247,6 +5303,10 @@
    [
     99,
     "AggSiCjMA00"
+   ],
+   [
+    100,
+    "PS0t16l3GJE"
    ],
    [
     102,
@@ -5907,6 +5967,10 @@
     "CWFyah4jEGw"
    ],
    [
+    105,
+    "H0lSgDdKm7w"
+   ],
+   [
     112,
     "LLXJQAi3GpQ"
    ]
@@ -6049,6 +6113,10 @@
     "PlTnBuMulN0"
    ],
    [
+    110,
+    "7X_3WhhQNYQ"
+   ],
+   [
     112,
     "S9SJK048iPI"
    ]
@@ -6105,6 +6173,10 @@
    [
     88,
     "6QXB7YNX9Yo"
+   ],
+   [
+    89,
+    "62HryNrOjCU"
    ],
    [
     112,
@@ -6183,6 +6255,10 @@
    [
     93,
     "Hx9Sf-FRWMg"
+   ],
+   [
+    94,
+    "DDdYZY4XmdU"
    ],
    [
     98,
@@ -6273,6 +6349,14 @@
    [
     90,
     "eEzwl8n2pZQ"
+   ],
+   [
+    91,
+    "qe5npTuBgq0"
+   ],
+   [
+    92,
+    "9qb4wlCCEYg"
    ],
    [
     112,
@@ -6375,6 +6459,10 @@
    [
     102,
     "wo1UvepW064"
+   ],
+   [
+    103,
+    "T843vJpjyL0"
    ],
    [
     112,
@@ -6483,6 +6571,10 @@
     "HMB9O0rpzN8"
    ],
    [
+    102,
+    "fY5OI2Uhw6A"
+   ],
+   [
     112,
     "oxhC1B6XhhM"
    ]
@@ -6587,6 +6679,10 @@
    [
     101,
     "gr3-tEEEifU"
+   ],
+   [
+    102,
+    "bh-bSKz3cwM"
    ],
    [
     112,
@@ -6727,6 +6823,10 @@
     "HsMmewpKRw8"
    ],
    [
+    111,
+    "WC0AWcyMJ2g"
+   ],
+   [
     112,
     "F25AX7E3Iq8"
    ]
@@ -6783,6 +6883,10 @@
    [
     89,
     "ykCDELIdwAg"
+   ],
+   [
+    90,
+    "i8v7o-v3BNw"
    ],
    [
     94,
@@ -6921,6 +7025,10 @@
    [
     99,
     "dxsjicvgMJI"
+   ],
+   [
+    100,
+    "EQ0HqU0gQMY"
    ],
    [
     112,
